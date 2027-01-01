@@ -1,7 +1,5 @@
 # hopforge
 
-📘 **Complete manual (PDF):** [docs/hopforge_manual.pdf](docs/hopforge_manual.pdf) — documentation, tutorials and quizzes in one file.
-
 **A universal tight-binding engine: from 1D chains to 3D crystals and Wannier90 models.**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24334647.svg)](https://doi.org/10.5281/zenodo.24334647)
@@ -36,8 +34,6 @@ DFT Wannier90 model. Every tool works on all of them:
 | **Parallel** | `n_jobs=40` on any sweep, k-mesh, Wilson loop, disorder average or KPM run; one BLAS thread per worker; SLURM example included |
 | **Validation** | 77 benchmarks against published results ([BENCHMARKS.md](BENCHMARKS.md)), a benchmark for each of the 36 library models, and 140 tests |
 | **Learning** | 24 executed tutorial notebooks (four of them step-by-step "build your own Hamiltonian" walkthroughs), each followed by a 20-question quiz (480 questions) |
-
-**Overview slides:** [docs/slides/hopforge_overview.pdf](docs/slides/hopforge_overview.pdf) (Beamer, every feature with figures; source in `docs/slides/`).
 
 ![neighbour shells](docs/img/lattice_shells.png)
 
